@@ -1,12 +1,13 @@
-# Generador de Carta Gantt y Curva S (Streamlit)
+# Generador de Carta Gantt y Curva S por Fechas (Streamlit)
 
-Aplicación web en Python/Streamlit para gestionar cronogramas semanales, calcular la Curva S de avance físico (Valor Ganado y SPI) y exportar gráficos de alta resolución (hasta 400 DPI, con opción de fondo transparente) listos para presentaciones ejecutivas (PPT).
+Aplicación web en Python/Streamlit para gestionar cronogramas detallados con fechas reales de calendario (`Fecha Inicio` a `Fecha Término`), calcular la Curva S de avance físico (Planificado vs. Real y SPI) y exportar gráficos de alta resolución (hasta 400 DPI) listos para presentaciones ejecutivas (PPT).
 
 ## Características
-- Edición interactiva de actividades, fases, responsables, pesos y avance real.
-- Cálculo automático de Curva S (Planificado vs. Real) e indicador de desempeño de cronograma (SPI).
-- Exportación directa a PNG de alta resolución: Carta Gantt, Curva S y Panel Combinado.
-- Importación y respaldo local en formato `.csv` (sin almacenamiento persistente en el servidor).
+- Cronograma basado en fechas exactas (`DD/MM/YYYY`), no en números de semana genéricos.
+- Cálculo diario de la Curva S acumulada (Valor Ganado e indicador SPI) con selector de fecha de corte.
+- Modo Línea Base (Kick-off) ocultando la fecha de corte o modo Seguimiento Activo.
+- Exportación directa a PNG de alta resolución (Carta Gantt, Curva S y Panel Combinado) con opción de fondo transparente.
+- Importación y respaldo local en `.csv` (compatible con Excel en UTF-8).
 
 ## Ejecución local
 ```bash
